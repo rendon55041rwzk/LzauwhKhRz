@@ -1,0 +1,18 @@
+import random
+
+# Generate a list of random numbers
+random_numbers = [random.randint(1, 100) for _ in range(10)]
+
+# Print the random numbers
+for num in random_numbers:
+    print(num)
+
+# Calculate the sum of the random numbers
+total = sum(random_numbers)
+print("Sum of the random numbers: ", total)
+
+# Find the maximum and minimum random numbers
+maximum = max(random_numbers)
+minimum = min(random_numbers)
+print("Maximum number: ", maximum)
+print("Minimum number: ", minimum)
